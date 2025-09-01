@@ -12,6 +12,10 @@
         #student_table, th, td{
             border-collapse: collapse;
         }
+        #spanning-table{
+            width: 50%;
+            height: 200px;
+        }
     </style>
 </head>
 <body>
@@ -22,7 +26,7 @@
             <th>Phone_no</th>
         </tr>
         <tr>
-            <td>111</td>
+            <td colspan="2">111</td>
             <td>Bidha</td>
             <td>77298246</td>
         </tr>
@@ -37,6 +41,36 @@
             <td>77634972</td>
         </tr>
     </table>
+
+    <br><br>
+    
+
+    <div>
+        <table border="1" id="spanning-table">
+        
+    
+        <tr>
+            <td>A</td>
+            <td colspan="2">B</td>
+        </tr>
+        <tr>
+            <td rowspan="2">C</td>
+            <td>D</td>
+            <td>E</td>
+        </tr>
+        <tr>
+            <td>F</td>
+            <td>G</td>
+        </tr>
+        
+            
+            
+        
+        
+        </table>
+    </div>    
+
+    
     
 </body>
 </html>
